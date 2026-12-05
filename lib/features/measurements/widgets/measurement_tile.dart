@@ -454,7 +454,7 @@ class _MonthAxis extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final locale = Localizations.localeOf(context).languageCode;
+    final locale = dateLocaleOf(context).toString();
     final today = DateTime.now();
 
     final monthFormat = DateFormat.MMM(locale);
